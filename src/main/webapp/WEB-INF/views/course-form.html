@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      layout:decorate="layout/main-layout">
+
+<div layout:fragment="content">
+
+    <form th:action="@{/course/update}" th:object="${course}" method="post">
+
+        <input type="text" th:field="*{price}" />
+        <input type="text" th:field="*{startDate}" />
+
+        <button type="submit">Save</button>
+
+    </form>
+
+</div>
+</html>
